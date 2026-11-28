@@ -133,7 +133,6 @@ async function dataCreate() {
     console.log("verkauf_datum:", verkauf_datum);
     console.log("menge:", menge);
     console.log("artikelnr:", artikelnr);
-    console.log("username:", username);
     try {
         const response = await fetch(`${api_url}/data/create?username=${username}&artikelnr=${artikelnr}&date=${verkauf_datum}&menge=${menge}`, {
             headers: {
