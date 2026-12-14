@@ -1,3 +1,7 @@
 # MKLager
 
-This repository contains an inventory app with an Express API deployed to Cloudflare Workers and a simple frontend.
+Diese Repository beeinhaltet die Webapp "MKLager". Sie ist für das Lagermanagement von Consultants mit Mary Kay.
+
+Sie dient auch als Diplomarbeit bei der TEKO.
+
+Zugriff auf die Webapp ist mit der URL https://mklager.pages.dev
