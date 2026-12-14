@@ -9,7 +9,7 @@ async function handleLogin() {
             headers: {
                 "Content-Type": "application/json"
             }
-        })
+        });
         const data = await response.json();
         if(!data.auth) {
             output.textContent = "*Consultant Nummer oder Passwort ist falsch*";
@@ -46,5 +46,3 @@ async function handleLogout() {
         throw error;
     }
 }
-
-//https://mklager-api.nic-weber.workers.dev/user/login?connumber=tester&password=test

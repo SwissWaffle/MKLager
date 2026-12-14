@@ -40,8 +40,7 @@ async function dataMonth(month) {
             headers: {
                 "Content-Type": "application/json"
             }
-            //https://mklager-api.nic-weber.workers.dev/data/month?username=tester&date=11/26
-        })
+        });
         const data = await response.json();
         dataDisplay(data);
         disEintragDisplay();
@@ -64,9 +63,8 @@ async function dataMonthPast() {
         const response = await fetch(`${api_url}/data/month/pastdate?username=${username}&date=${verkauf_datum}`, {
             headers: {
                 "Content-Type": "application/json"
-            }
-            //https://mklager-api.nic-weber.workers.dev/data/month/pastdate?username=tester&date=11/26
-        })
+            } 
+        });
         const data = await response.json();
         dataDisplay(data);
         disEintragDisplay();
@@ -105,8 +103,7 @@ async function dataSpecific() {
             headers: {
                 "Content-Type": "application/json"
             }
-        
-        })
+        });
         console.log("fetch", `${api_url}/data/specific?username=${username}${name !== "" && name !== undefined ? `&name=${name}` : `&name=none`}${artikelnr !== "" && artikelnr !== undefined ? `&artikelnr=${artikelnr}` : `&artikelnr=none`}${pflegeserie !== "" && pflegeserie !== undefined ? `&pflegeserie=${pflegeserie}` : `&pflegeserie=none`}${kategorie !== "" && kategorie !== undefined ? `&kategorie=${kategorie}` : `&kategorie=none`}${farbe === "" ? `&farbe=none` : `&farbe=${farbe}`}${hauttyp !== "" && hauttyp !== undefined ? `&hauttyp=${hauttyp}` : `&hauttyp=none`}${date ? `&date=${verkauf_datum}` : `&date=none`}`);
         const data = await response.json();
         dataDisplay(data);
@@ -117,7 +114,6 @@ async function dataSpecific() {
         throw error;
     }
 }
-//https://mklager-api.nic-weber.workers.dev/data/specific?username=tester&name=null&artikelnr=null&pflegeserie=Repair&kategorie=null&farbe=null&hauttyp=null&date=null
 
 async function dataCreate() {
     var username = document.getElementById("username").textContent;
@@ -138,8 +134,7 @@ async function dataCreate() {
             headers: {
                 "Content-Type": "application/json"
             }
-
-        })
+        });
         const data = await response.json();
         if (data.success) {
             console.log("Data created successfully");
@@ -173,7 +168,7 @@ async function dataChange() {
             headers: {
                 "Content-Type": "application/json"
             }
-        })
+        });
         const data = await response.json();
         if (data.success) {
             console.log("Data changed successfully");
@@ -199,7 +194,7 @@ async function dataDeleteConfirm() {
             headers: {
                 "Content-Type": "application/json"
             }
-        })
+        });
         const data = await response.json();
         if (data.success) {
             console.log("Data deleted successfully");
